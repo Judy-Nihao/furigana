@@ -1,10 +1,13 @@
 # Chrome Extension : Get Furigana 
 
-這是一個電腦版 Google Chrome 擴充功能，可以替網頁上任選日文字詞，標上平假名拼音。
+這是一個電腦版 Google Chrome 的實驗性擴充功能，可以替網頁上任選日文字詞，標上平假名拼音。
+
+Chrome 線上應用程式商店下載連結：https://chrome.google.com/webstore/detail/get-furigana/dchihgkphjeilnkgmjnfocmikobadbml/related?hl=zh-TW&authuser=0
+
 
 ## 解決的需求
 
-> 我想知道這個漢字怎麼念！(或者說，讀音是怎麼拼的？)
+> 想知道這個日文漢字怎麼念！(或者說，讀音是怎麼拼的？)
 
 日語初學者對漢字讀音還不熟，很需要在漢字上面標註「平假名」輔助讀法，這種注音假名就稱為 Furigana (振り仮名) 。
 
@@ -13,8 +16,6 @@
 ![](https://github.com/Judy-Nihao/furigana/blob/main/public/extension-demo.jpeg?raw=true)
 
 ## 示範影片
-
-（ 擴充功能上架審核中 ）
 
 01: https://www.youtube.com/watch?v=Qt6EgHHGims
 
@@ -62,11 +63,9 @@
 ## 使用限制
 [gooラボAPI官方文件](https://labs.goo.ne.jp/apiusage/)
 
-非商用使用：
+非商業性使用：
 > Please use goo labs APIs for non-commercial purpose only. 
 
-請求上限：官方文件提到他們的 API 是實驗性的服務，若一天之內請求太多次，會限制請求，但是沒有明說上限次數是多少。
+請求上限：官方文件提到他們的 API 是實驗性的服務，若一天之內請求太多次，會限制請求，但是沒有明說上限次數是多少。所以若超出請求次數，擴充功能可能會有失靈的時候。
 
-> "We may restrict the usage in case when occurring the enormous volume of accesses in a day, or the big requests are sent in."
-
-所以若超出請求次數，擴充功能可能會有失靈的時候。
+> "goo Labs API is an experimental service provided by NTT DOCOMO, INC. We may restrict the usage in case when occurring the enormous volume of accesses in a day, or the big requests are sent in. "
